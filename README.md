@@ -86,3 +86,6 @@ tft.begin(LCD_K800_MIRROR);    // K800i / K790i mirror-like
 <img src="SE_S500_W580_K800_graphicstest/images/LCD SE-K800.jpg" alt="Sony Ericsson K800i LCD" width="400">
 
 
+
+https://youtu.be/YQ4JUdtDCLg
+
