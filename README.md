@@ -79,8 +79,10 @@ tft.begin(LCD_K800_MIRROR);    // K800i / K790i mirror-like
 
 ## Photos
 
-<!-- Если у вас есть фото дисплеев или схемы подключения, загрузите их в репозиторий (например, в папку images/) и раскомментируйте строки ниже:
-![Sony Ericsson S500i LCD](images/s500i.jpg)
-![Sony Ericsson K800i LCD](images/k800i.jpg)
--->
+### Sony Ericsson S500i / W580i LCD
+<img src="SE_S500_W580_K800_graphicstest/images/LCD SE-S500.jpg" alt="Sony Ericsson S500i LCD" width="400">
+
+### Sony Ericsson K800i LCD
+<img src="SE_S500_W580_K800_graphicstest/images/LCD SE-K800.jpg" alt="Sony Ericsson K800i LCD" width="400">
+
 
