@@ -2,6 +2,8 @@
 
 Arduino library for **2.0" TFT LCD displays (240×320)** from Sony Ericsson **K800i, K790i, S500i, and W580i** phones based on the **Renesas R61505** driver (`ID = 0x1505`, compatible with the Renesas R615xx series).
 
+To work with this, you need to install the Adafruit_GFX library.
+
 Tested in the **Arduino IDE** using an **STM32F103C8T6 (Blue Pill)** board.
 
 ## Usage
